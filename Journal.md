@@ -12,4 +12,6 @@ This is a list of notable ways my project changed throughout its life as I conti
 - Upgrading to Webpack v5
 - Integrating CSS Modules
 - Upgrading to Socket.IO v3
-- Refactoring game grid to allow for implementations in DOM, SVG, or canvas.
+- Switching from npm to pnpm
+  - I also tried yarn berry. I much prefer pnpm for its "vanilla"-ness
+- Refactoring game grid to allow for implementations in DOM, SVG, or canvas
