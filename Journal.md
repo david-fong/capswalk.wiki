@@ -17,3 +17,4 @@ This is a list of notable ways my project changed throughout its life as I conti
 - `2021.01.31` Refactoring game grid to allow for implementations in DOM, SVG, or canvas
 - `2021.02.10` Switch from Socket.IO down to ws
 - `2021.02.21` Switch from ts-loader to esbuild-loader
+- `2021.03.30` Switch from express to koa
